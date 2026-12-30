@@ -1,0 +1,27 @@
+{
+  "mylink": {
+    "ip": "192.168.1.100",
+    "port": 44100,
+    "system_id": "YOUR_MYLINK_SYSTEM_ID",
+    "device_id": "YOUR_MYLINK_DEVICE_ID",
+    "max_channels": 16
+  },
+  "weather": {
+    "city": "San Francisco, CA",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "shade_name": "Living Room",
+    "threshold_c": 30.0
+  },
+  "matter": {
+    "node_id": "somfy-matter-hub",
+    "port": 5540,
+    "passcode": 12345678,
+    "discriminator": 3840,
+    "shades": [
+      { "id": "living_room", "label": "Living Room", "channel": 1 },
+      { "id": "office", "label": "Office", "channel": 2 },
+      { "id": "all", "label": "All Shades", "channel": 3 }
+    ]
+  }
+}

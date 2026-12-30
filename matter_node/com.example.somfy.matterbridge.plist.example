@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.somfy.matterbridge</string>
+
+    <key>WorkingDirectory</key>
+    <string>/path/to/somfy_mylink/matter_node</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/node</string>
+        <string>/path/to/somfy_mylink/matter_node/matter_bridge.js</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/path/to/somfy_mylink/matter_node/matter_bridge.log</string>
+    <key>StandardErrorPath</key>
+    <string>/path/to/somfy_mylink/matter_node/matter_bridge.log</string>
+</dict>
+</plist>

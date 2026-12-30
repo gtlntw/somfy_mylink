@@ -1,0 +1,22 @@
+# Local secrets & personal config
+config.json
+.env
+.env.*
+!.env.example
+
+# Personal LaunchAgent plists (track .plist.example templates only)
+*.plist
+!*.plist.example
+
+# Logs
+*.log
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store

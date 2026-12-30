@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.somfy.weathercheck</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/path/to/somfy_mylink/check_weather_and_move.py</string>
+    </array>
+
+    <!-- Run every day at 12:00 PM (noon) local time -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>12</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/path/to/somfy_mylink/weather_automation.log</string>
+    <key>StandardErrorPath</key>
+    <string>/path/to/somfy_mylink/weather_automation.log</string>
+</dict>
+</plist>
